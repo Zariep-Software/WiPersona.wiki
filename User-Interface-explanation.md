@@ -23,9 +23,11 @@ WiPersona UI is a quite simple, everytime you open the program, you will see a m
    |                                                                         |  Source code                    |
    | Show background: [ ]                                                    |                                 |
    | Select background: [select file]                                        |  Online help                    |
+   | In-talk effect: [none]                                                  |                                 |
+   | Effect on Talk to Scream: [ ]                                           |                                 |
    |                                                                         |                                 |
-   |Voice Settings                                                           |  [Save config][Restore defaults]|
-   |                                                                         |  [Show link to this config]     |
+   |Voice Settings                                                           | [Save config][Restore defaults] |
+   |                                                                         | [Show link to this config]      |
    |      Give mic access to completely start the program                    |                                 |
    |                                                                         |                                 |
    | Request mic access                                                      |                                 |
@@ -47,7 +49,9 @@ WiPersona UI is a quite simple, everytime you open the program, you will see a m
 | Avatar at center   | Avatar    |Checkbox| Toggle centered avatar
 | X Position         | Avatar    |Number  | Select avatar X Position if is not centered
 | Y Position         | Avatar    |Number  | Select avatar Y Position if is not centered
-| Avatar Size (px)   | Avatar    |Number  | Selecet avatar size
+| Avatar Size (px)   | Avatar    |Number  | Select avatar size
+| In-talk effect     | Avatar    |Number  | Select/disable avatar in-talk animation
+| Effect on Talk to Scream| Avatar    |Checkbox  | Toggle on scream animation
 | Show background    | Background|checkbox| Toggle background
 | Select background  | Background|checkbox| Select background if background is enabled
 | Request mic access | Voice     |Button  | Request Microphone access to web browser
@@ -57,7 +61,7 @@ WiPersona UI is a quite simple, everytime you open the program, you will see a m
 | Save config        | Settings  |Button  | Save config using browser cookies
 | Restore defaults   | Settings  |Button  | Restore config to default values (overwriting cookies) and reload the page
 | Show link to this config| Settings  |Button| Show a link to a shareable config based on the selected on the session
-| WiPersona          | Title     |Text    | Title, informational
+| WiPersona          | Info     |Text    | Title, informational
 | Created by ItzSelenux | Info   |Link    | link to ItzSelenux's Github profile
 | Zariep software 2024  | Info   |Link    | link to Zariep Software Organization Github profile
-| Source code        | Avatar    |Link    | link to WiPersona source code
+| Source code        | Info      |Link    | link to WiPersona source code
