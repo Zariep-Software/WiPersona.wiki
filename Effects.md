@@ -42,43 +42,7 @@ The **Shake** effect shakes the avatar rapidly, creating an aggressive and atten
 
 ---
 
-## 3. Bright Effect
-The **Bright** effect increases the brightness of the avatar, giving it a glowing appearance. This effect can be used to highlight the avatar.
-
-### CSS Code
-```css
-.bright {
-	filter: brightness(1.5); /* Brightness level */
-	transition: filter 0.5s ease; /* Smooth transition effect */
-}
-
-@keyframes bright {
-	from, to { filter: brightness(1); } /* Normal brightness */
-	50% { filter: brightness(1.5); } /* Brightest point */
-}
-```
-
----
-
-## 4. Dim Effect
-The **Dim** effect decreases the brightness of the avatar, creating a darker look. This can be used to indicate an inactive or less important state.
-
-### CSS Code
-```css
-.dim {
-	filter: brightness(0.5); /* Dim brightness level */
-	transition: filter 0.5s ease; /* Smooth transition effect */
-}
-
-@keyframes dim {
-	from, to { filter: brightness(1); } /* Normal brightness */
-	50% { filter: brightness(0.5); } /* Dimmest point */
-}
-```
-
----
-
-## 5. Gelatine Effect
+## 3. Gelatine Effect
 The **Gelatine** effect simulates a gelatin-like wobble. This effect gives a bouncy, soft look to the avatar, making it feel more dynamic.
 
 ### CSS Code
@@ -97,7 +61,7 @@ The **Gelatine** effect simulates a gelatin-like wobble. This effect gives a bou
 
 ---
 
-## 6. Pulse Effect
+## 4. Pulse Effect
 The **Pulse** effect creates a pulsing animation that makes the avatar appear to grow and shrink, simulating a heartbeat.
 
 ### CSS Code
@@ -115,7 +79,7 @@ The **Pulse** effect creates a pulsing animation that makes the avatar appear to
 
 ---
 
-## 7. Swing Effect
+## 5. Swing Effect
 The **Swing** effect makes the avatar swing back and forth, resembling a pendulum motion. This adds a dynamic element to the avatar's behavior.
 
 ### CSS Code
@@ -126,7 +90,7 @@ The **Swing** effect makes the avatar swing back and forth, resembling a pendulu
 }
 
 .swingtop {
-	transform-origin: bottom center; /* Pivot point for swinging */
+	transform-origin: top center; /* Pivot point for swinging */
 	animation: swing 0.5s; /* Duration: 0.5 seconds */
 }
 
@@ -138,3 +102,62 @@ The **Swing** effect makes the avatar swing back and forth, resembling a pendulu
 	100% { transform: translate(-50%, -50%) rotate(0deg); } /* Return to original position */
 }
 ```
+
+# Brightness Effects
+
+> [!Note]
+> Due to CSS limitations, although the brightness effects animations are programmed, they are not applied because they overlap with the animations of other effects.
+
+## 1. Bright Effect
+The **Bright** effect increases the brightness of the avatar, giving it a glowing appearance. This effect can be used to highlight the avatar.
+
+### CSS Code
+```css
+#Avatar.Silence.bright {
+/*
+	--brightness-input: 1.5;
+	--brightness-output: 1;
+	animation: dim 0.5s forwards;
+*/
+	filter: brightness(1); /* Set brightness to original value if is muted */
+}
+#Avatar.Speak.bright {
+/*
+	--brightness-input: 1;
+	--brightness-output: 1.5;
+	animation: dim 0.5s forwards;
+*/
+	filter: brightness(1.5); /* Set brightness higher when speaking*/
+}
+#Avatar.Speak.bright0 {
+	filter: brightness(1.5); /* Fix for when transitioning from speaking to screaming */
+}
+#Avatar.Scream.bright {
+	filter: brightness(1.5); /* Fix for when transitioning from speaking to screaming */
+}
+
+/* Unused keyframe,smoothly changes the brightness /*
+@keyframes dim {
+	from {
+		filter: brightness(brightness(var(--brightness-input)));
+	}
+	to {
+		filter: brightness(var(--brightness-output));
+	}
+}
+```
+
+---
+
+## 2. Dim Effect
+The **Dim** effect decreases the brightness of the avatar, creating a darker look. This can be used to indicate an inactive or less important state, in fact is a modified Bright effect
+
+### CSS Code
+```css
+.dim {
+	filter: brightness(0.5); /* Dim brightness level */
+	transition: filter 0.5s ease; /* Smooth transition effect */
+}
+```
+
+---
