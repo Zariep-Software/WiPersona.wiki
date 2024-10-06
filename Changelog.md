@@ -2,6 +2,13 @@
 > [!NOTE]
 > **This changelog is arranged from newest to oldest**
 
+## 1.21
+### Updates
+- Add support to translation with [SJTSW](https://github.com/ItzSelenux/SJTSW)
+- Add Spanish translations
+### Fixes
+- Move launchers to $SYSTEM_bin because itch executable detection 
+
 ## 1.2
 
 ### Updates:
