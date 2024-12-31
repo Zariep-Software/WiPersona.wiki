@@ -10,7 +10,7 @@
 - Modify settings logic to use IndexedDB instead of Cookies
 - Slightly modify the UI removing now unecessary messages
 ### Fixes
-- Disable "Request Mic Access" button after gettings microphone access (multiple calls causes low performance)
+- Disable "Request Mic Access" button after getting microphone access (multiple calls causes low performance)
 
 ## 1.21
 ### Updates
