@@ -7,22 +7,18 @@ WiPersona UI is a quite simple, everytime you open the program, you will see a m
    +-----------------------------------------------------------------------------------------------------------+
    | Avatar Settings                                                         |                                 |
    |                                                                         |                                 |
-   |  Due to security reason, WiPersona can't save information about selected|                                 |
-   |  files, if you are running WiPersona locally, put your pictures in "res"|                                 |
-   |  folder, sorry for the inconvenience.                                   |                                 |
-   |                                                                         |                                 |
    | Avatar (Mute): [select file]                                            |                                 |
    | Avatar (Talking): [select file]                                         |          WiPersona              |
    | Avatar (Screaming): [select file]                                       |                                 |
-   | Avatar at center: [ ]                                                   |  v1.2                           |
+   | Avatar at center: [ ]                                                   |  v1.22                          |
    | X Position:  10                                                         |                                 |
-   | Y Position:  10                                                         |  Created by ItzSelenux          |
+   | Y Position:  10                                                         |  Zariep software 2025           |
    | Avatar Size (px):  512                                                  |                                 |
-   |                                                                         |  Zariep software 2024           |
-   | Background Settings                                                     |                                 |
    |                                                                         |  Source code                    |
+   | Background Settings                                                     |                                 |
+   |                                                                         |  Online manual                  |
    |  Show background: [ ]                                                   |                                 |
-   |  Select background: [select file]                                       |  Online manual                  |
+   |  Select background: [select file]                                       |                                 |
    |  In-talk effect: [none]                                                 |                                 |
    |  Effect on Talk to Scream: [ ]                                          |                                 |
    |                                                                         |                                 |
@@ -30,7 +26,7 @@ WiPersona UI is a quite simple, everytime you open the program, you will see a m
    |                                                                         | [Show link to this config]      |
    |      Give mic access to completely start the program                    |                                 |
    |                                                                         |                                 |
-   | Request mic access                                                      |                                 |
+   | [Request mic access]                                                    |                                 |
    |                                                                         |                                 |
    | Voice Status: Silence                                                   |                                 |
    | Speech Threshold: 15 15 <---------------->                              |                                 |
