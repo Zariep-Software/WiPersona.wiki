@@ -2,6 +2,16 @@
 > [!NOTE]
 > **This changelog is arranged from newest to oldest**
 
+# 1.22
+### Updates
+- Add Portuguese translations
+- Add the ability of save imported images using [IndexedDB](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API)
+# Changes
+- Modify settings logic to use IndexedDB instead of Cookies
+- Slightly modify the UI removing now unecessary messages
+# Fixes
+- Disable "Request Mic Access" button after gettings microphone access (multiple calls causes low performance)
+
 ## 1.21
 ### Updates
 - Add support to translation with [SJTSW](https://github.com/ItzSelenux/SJTSW)
