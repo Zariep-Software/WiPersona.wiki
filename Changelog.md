@@ -2,6 +2,13 @@
 > [!NOTE]
 > **This changelog is arranged from newest to oldest**
 
+## 1.23
+### Updates
+- Add  "Choose Microphone" feature that is persistent if the settings are saved
+- Add "Pause/Resume Microphone button"
+### Fixes
+- Update Windows launchers to solve problems with relative path
+
 ## 1.22
 ### Updates
 - Add Portuguese translations
