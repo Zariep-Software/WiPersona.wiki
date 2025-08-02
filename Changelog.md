@@ -2,6 +2,17 @@
 > [!NOTE]
 > **This changelog is arranged from newest to oldest**
 
+## 1.3
+### Updates
+- Add a lot of CSS rules to make the UI Nicer
+- Add avatar folders
+- Add draggable images
+- Add the ability of resize and move the avatar directly with the cursor
+### Changes
+- Base UI layout is now more responsive
+### Fixes
+- Fix bugs with Show link of this config
+
 ## 1.23
 ### Updates
 - Add  "Choose Microphone" feature that is persistent if the settings are saved
